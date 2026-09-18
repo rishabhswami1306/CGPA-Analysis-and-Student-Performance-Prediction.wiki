@@ -14,3 +14,24 @@
 | 7 | References | IEEE References |
 
 ---
+
+# 1. Introduction
+
+| Topic | Description |
+|---------|------------|
+| Problem Statement | To develop a machine learning-based system that analyzes students’ academic performance and predicts their CGPA and performance level using factors such as marks, attendance, semester, and previous academic records. |
+| Objectives | • Analyze students’ academic performance. <br> • Predict students’ CGPA using Machine Learning. <br> • Compare student performance across semesters/departments. <br> • Provide visual reports for teachers and administrators. |
+| Application of Project | • Student Performance Prediction <br> • Department-wise Performance Analysis <br> • Performance Reports and Dashboards <br> • Academic Counseling |
+
+---
+
+# 2. Literature Survey
+
+| Topic | Description |
+|---------|------------|
+| Background |Student performance is usually evaluated using marks, SGPA, CGPA, attendance, and previous academic records. An ML-based system can analyze these factors to identify performance trends and predict future CGPA. |
+| Existing Systems | • College Student Information Management Systems <br> • Basic student result analysis portals <br> • Manual CGPA calculation systems <br> • ML-based student performance prediction systems |
+| Limitations of Existing Systems | • Manual analysis can be time-consuming. <br> • Mostly focus on past results rather than prediction. <br> • Limited visualization and performance comparison. <br> • Many systems do not provide personalized performance insights. |
+
+---
+
