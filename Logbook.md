@@ -65,21 +65,6 @@
 | 5 |  |
 | 6 |  |
 
-### Algorithm
-
-| Step | Description |
-|------|-------------|
-| 1 | Login Page |
-| 2 |  |
-| 3 |  |
-| 4 |  |
-| 5 |  |
-| 6 |  |
-| 7 |  |
-| 8 |  |
-| 9 |  |
-| 10 | End |
-
 ---
 
 # 4. Implementation Details
@@ -122,6 +107,20 @@
 | [5] | ScienceDirect |
 
 ---
+
+# 8. Published Paper
+
+| Particular | Details |
+|------------|---------|
+| Paper Title | CGPA Analysis and Student Performance Prediction System |
+| Journal Name | International Journal of Sciences and Innovation Engineering (IJSCI) |
+| ISSN | 3049-0251 |
+| Volume | 03 |
+| Issue | 10 |
+| Publication Date |  October 2026 |
+| Authors | Manisha S. Patil, Rishabh Subhash Swami, Diya Manoj Prajapat, Harshada Vijay Borse, Jeeya Anilkumar Prajapati |
+| Status | Published |
+| Pages |  |
 
 ## Abstract
 
@@ -171,4 +170,69 @@
 | 5 | Better Performance Tracking |
 | 6 | Easy Performance Comparison |
 
+## IEEE Citation
 
+| Reference |
+|------------|
+| M. S. Patil, R. S. Swami, D. M. Prajapat, H. V. Borse and J. A. Prajapati, "CGPA Analysis and Student Performance Prediction System," International Journal of Sciences and Innovation Engineering (IJSCI), vol. 03, no. 10, pp. 47-52,  October 2026. |
+
+# 9. PO, PSO and SDG Mapping
+
+## Project Information
+
+| Particular | Details |
+|------------|---------|
+| Project Title | CGPA Analysis and Student Performance Prediction System |
+| Type | Web-Based Application Project |
+| Objective | To develop a system that manages student academic records, analyzes CGPA and predicts future academic performance. |
+
+## Key Features
+
+| Sr. No. | Feature |
+|----------|---------|
+| 1 | Student Academic Record Management |
+| 2 | SGPA and CGPA Analysis |
+| 3 | Student Performance Prediction |
+| 4 | Attendance Monitoring System |
+| 5 | Semester-Wise Performance Tracking |
+| 6 | Faculty and Admin Dashboard |
+| 7 | CSV-Based Data Upload |
+| 8 | Secure Data Storage and Management |
+
+## PO Mapping
+
+| PO | Description |
+|----|-------------|
+| PO1 – Engineering Knowledge | Applied web development technologies such as HTML, CSS, JavaScript, Bootstrap, MongoDB, machine learning knowledge to develop the system. |
+| PO2 – Problem Analysis | We studied problems in manual student record management and performance tracking. |
+| PO3 – Design/Development of Solutions | We designed a web application to manage academic records and predict student performance. |
+| PO4 – Conduct Investigations of Complex Problems | We analyzed student academic data and tested the system and prediction models. |
+| PO5 – Modern Tool Usage | Used modern development tools and technologies including  Python, Flask, MongoDB, Pandas, NumPy and Scikit-learn. |
+| PO6 – The Engineer and Society | Our system helps students and teachers understand academic performance and take necessary steps for improvement. |
+| PO7 – Environment and Sustainability | Digital records reduce the need for paper-based academic records. |
+| PO8 – Ethics | The system aims to protect student information through secure login and role-based access. |
+| PO9 – Individual and Team Work | All team members contributed to project planning, development, testing and documentation. |
+| PO10 – Communication | We prepared project reports and presentations to explain the system and its working. |
+| PO11 – Project Management and Finance | We planned the project work, divided tasks and managed the available resources and time. |
+| PO12 – Life-long Learning | We learned new technologies related to web development, databases and machine learning. |
+
+## PSO Mapping
+
+| PSO | Description |
+|------|------------|
+| PSO1 | We developed a web-based application using programming languages, database technology and modern development tools. |
+| PSO2 | We used data analysis and machine learning techniques to solve an academic problem and support better decision-making. |
+
+## SDG Mapping
+
+| SDG | Contribution | Expected Outcome |
+|------|-------------|------------------|
+| SDG 4 – Quality Education, Innovation and Infrastructure | The system helps students and teachers monitor academic performance and identify areas where students need improvement. | Supports better academic monitoring and helps students improve their learning performance.|
+
+---
+
+# 10. Plagiarism Undertaking
+
+| Declaration |
+|-------------|
+| We hereby declare that the project entitled "CGPA Analysis and Student Performance Prediction System" is an original work carried out by us under the guidance of our project guide. The work submitted has not been copied from any other source and all references used have been properly acknowledged. |
